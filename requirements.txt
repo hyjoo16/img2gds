@@ -1,0 +1,8 @@
+# core (PNG/JPG/BMP input)
+numpy
+opencv-python-headless
+gdstk
+pillow
+matplotlib
+# optional: SVG input
+cairosvg
